@@ -70,5 +70,10 @@
     "address": "GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q",
     "domain": "usdt0.to",
     "notes": "Provided by the USDT0 team"
+  },
+  {
+    "address": "CD2AZ7QNAV77GANJMOO2PGNZORFOZZ7BUKBAXOXDGBO6TJTOI2K5ZLE4",
+    "domain": "app.agama.finance",
+    "notes": "agUSD contract token"
   }
 ]
